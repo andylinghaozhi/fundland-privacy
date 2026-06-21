@@ -3,7 +3,7 @@
 **生效日期：2026 年 6 月 21 日**
 **最後更新：2026 年 6 月 21 日**
 
-FundLand（下稱「本 App」、「我們」）由凌浩智（Haozhi Ling）開發及營運。我們高度重視
+FundLand（下稱「本 App」、「我們」）由Haozhi Ling 開發及營運。我們高度重視
 您的個人資料私隱，本政策說明我們點樣蒐集、使用、儲存及保護您嘅資料，並符合香港
 《個人資料（私隱）條例》（PDPO，Cap. 486）及 Apple App Store 嘅披露要求。
 
@@ -133,7 +133,7 @@ Yahoo Finance API 只用於顯示公開市場數據，唔涉及您個人資料�
 
 如對本政策有任何疑問或要行使您嘅權利，請聯絡：
 
-**凌浩智 (Haozhi Ling)**
+**Haozhi Ling**
 電郵：andy.linghaozhi@gmail.com
 App：FundLand
 管轄地：香港特別行政區
